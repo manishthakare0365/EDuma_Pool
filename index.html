@@ -54,6 +54,7 @@ header{background:#fff;box-shadow:0 2px 16px rgba(0,119,182,.12);position:sticky
 /* LOGO */
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0;}
 .logo-icon{width:42px;height:42px;flex-shrink:0;}
+.logo-img{height:52px;width:auto;object-fit:contain;}
 .logo-text{display:flex;flex-direction:column;line-height:1.1;}
 .logo-text .brand{font-family:'Poppins',sans-serif;font-size:18px;font-weight:900;color:var(--primary-dark);letter-spacing:-.5px;}
 .logo-text .brand span{color:var(--aqua);}
@@ -446,17 +447,7 @@ footer{background:#040d1a;color:#8899aa;padding:60px 0 20px;}
   <div class="header-inner">
     <!-- LOGO -->
     <a href="#" class="logo">
-      <svg class="logo-icon" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="21" cy="21" r="21" fill="#023e8a"/>
-        <path d="M8 22c3-6 8-10 13-9.5 3 .3 5.5 2 8 4l3-4s-1 5-2 7c2 1 4 3 4 5s-3 3-5 2c-2 4-6 7-10 7-7 0-13-5.5-11-12.5z" fill="#00b4d8"/>
-        <path d="M24 19c0 0 3-3 6-2" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
-        <circle cx="29" cy="18" r="1.2" fill="#fff"/>
-        <path d="M10 25s4 3 8 2.5" stroke="rgba(255,255,255,0.5)" stroke-width="1" stroke-linecap="round"/>
-      </svg>
-      <div class="logo-text">
-        <span class="brand">Aqua<span>shark</span></span>
-        <span class="sub">Pools &amp; Spas</span>
-      </div>
+      <img src="logo.png" alt="Aqua Shark Pools & Spas" class="logo-img">
     </a>
 
     <nav>
@@ -979,8 +970,7 @@ footer{background:#040d1a;color:#8899aa;padding:60px 0 20px;}
     <div class="footer-grid">
       <div>
         <div class="footer-logo">
-          <svg width="36" height="36" viewBox="0 0 42 42" fill="none"><circle cx="21" cy="21" r="21" fill="#023e8a"/><path d="M8 22c3-6 8-10 13-9.5 3 .3 5.5 2 8 4l3-4s-1 5-2 7c2 1 4 3 4 5s-3 3-5 2c-2 4-6 7-10 7-7 0-13-5.5-11-12.5z" fill="#00b4d8"/><circle cx="29" cy="18" r="1.2" fill="#fff"/></svg>
-          <span class="brand">Aqua<span style="color:var(--aqua);">shark</span></span>
+          <img src="logo.png" alt="Aqua Shark Pools & Spas" style="height:52px;width:auto;filter:brightness(0) invert(1);">
         </div>
         <div class="iso-badge" style="margin-bottom:14px;"><i class="fa fa-certificate"></i> ISO Certified Company</div>
         <p class="footer-desc">Making Every Swim Extraordinary. India's leading fiberglass pool manufacturer and exclusive distributor for Platinum Spas, Master Spas, Chilly Goat &amp; Michael Phelps SwimSpas.</p>
