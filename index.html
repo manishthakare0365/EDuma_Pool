@@ -90,9 +90,9 @@ nav{flex:1;display:flex;align-items:center;gap:2px;}
 .enquire-btn:hover{background:var(--primary-dark);transform:translateY(-1px);}
 
 /* ── HERO ── */
-.hero{position:relative;overflow:hidden;}
-.slides{display:flex;transition:transform .7s cubic-bezier(.4,0,.2,1);}
-.slide{min-width:100%;height:580px;display:flex;align-items:center;position:relative;overflow:hidden;}
+.hero{position:relative;overflow:hidden;width:100%;}
+.slides{display:flex;transition:transform .7s cubic-bezier(.4,0,.2,1);width:100%;}
+.slide{min-width:100%;width:100%;height:580px;display:flex;align-items:center;position:relative;overflow:hidden;}
 .slide-bg{position:absolute;inset:0;background:#03045e;}
 .slide-bg img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;}
 .slide-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,30,100,.82) 0%,rgba(2,62,138,.55) 50%,rgba(0,0,0,.25) 100%);}
@@ -127,13 +127,13 @@ nav{flex:1;display:flex;align-items:center;gap:2px;}
 
 /* ── CATEGORIES ── */
 .cat-section{background:#fff;border-bottom:1px solid var(--border);padding:20px 0;}
-.cat-inner{max-width:1280px;margin:0 auto;padding:0 20px;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;align-items:flex-start;}
+.cat-inner{max-width:1280px;margin:0 auto;padding:0 20px;display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;align-items:flex-start;justify-content:center;}
 .cat-inner::-webkit-scrollbar{display:none;}
-.cat-pill{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:88px;cursor:pointer;text-align:center;padding:10px 8px;border-radius:12px;transition:.2s;border:2px solid transparent;}
+.cat-pill{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:110px;cursor:pointer;text-align:center;padding:14px 10px;border-radius:14px;transition:.2s;border:2px solid transparent;}
 .cat-pill:hover,.cat-pill.active{border-color:var(--primary);background:var(--bg-light);}
-.cat-icon{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;border:2px solid var(--border);transition:.2s;}
+.cat-icon{width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:38px;border:2px solid var(--border);transition:.2s;}
 .cat-pill:hover .cat-icon,.cat-pill.active .cat-icon{border-color:var(--primary);}
-.cat-name{font-size:11px;font-weight:600;color:var(--text-light);line-height:1.3;}
+.cat-name{font-size:12px;font-weight:600;color:var(--text-light);line-height:1.3;}
 
 /* ── PROMO BANNERS ── */
 .promo-banners{max-width:1280px;margin:32px auto;padding:0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
@@ -970,7 +970,7 @@ footer{background:#040d1a;color:#8899aa;padding:60px 0 20px;}
     <div class="footer-grid">
       <div>
         <div class="footer-logo">
-          <img src="logo.png" alt="Aqua Shark Pools & Spas" style="height:52px;width:auto;filter:brightness(0) invert(1);">
+          <img src="logo.png" alt="Aqua Shark Pools & Spas" style="height:60px;width:auto;filter:drop-shadow(0 2px 8px rgba(0,180,216,0.4)) brightness(1.1);">
         </div>
         <div class="iso-badge" style="margin-bottom:14px;"><i class="fa fa-certificate"></i> ISO Certified Company</div>
         <p class="footer-desc">Making Every Swim Extraordinary. India's leading fiberglass pool manufacturer and exclusive distributor for Platinum Spas, Master Spas, Chilly Goat &amp; Michael Phelps SwimSpas.</p>
